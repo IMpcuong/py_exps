@@ -1,4 +1,4 @@
-# py_exps
+# py-experiments
 
 Two small Python experiments. Standard library only; runs on Python 3.9+.
 
